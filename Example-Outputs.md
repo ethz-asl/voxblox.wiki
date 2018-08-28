@@ -1,5 +1,3 @@
-# Example Outputs
-
 ## Machine Hall
 A mesh produced by Voxblox running inside a manifold mapper that fuses a SLAM systems poses with the output of a realsense D415 depthcamera. The map was generated while all systems were running fully onboard the pictured micro aerial vehicle.
 ![manifold_mapping](https://i.imgur.com/t5DHpJh.png)
