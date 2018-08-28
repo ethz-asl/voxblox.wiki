@@ -1,4 +1,4 @@
-# Contributing to voxblox
+# Contributing to Voxblox
 These steps are only necessary if you plan on contributing to voxblox.
 
 ### Code style
