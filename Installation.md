@@ -1,4 +1,3 @@
-# Installation
 To install voxblox, please install [ROS Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu), [ROS Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu) or [ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu).
 These instructions are for Ubuntu, Voxblox will also run on OS X, but you're more or less on your own there.
 
