@@ -10,7 +10,9 @@ Voxblox is a volumetric mapping library based mainly on Truncated Signed Distanc
  * Easily extensible with whatever integrators you want
  * Features an implementation of building Euclidean Signed Distance Fields (ESDFs, EDTs) directly from TSDFs.
 
-# Table of Contents
+![example_gif](http://i.imgur.com/2wLztFm.gif)
+
+# Wiki Table of Contents
 * [Paper and Video](#paper-and-video)
 * [Credits](#credits)
 * [Example Outputs](Example-Outputs)
@@ -31,11 +33,11 @@ Voxblox is a volumetric mapping library based mainly on Truncated Signed Distanc
 * [Using Voxblox for Planning](Using-Voxblox-for-Planning)
 * [Transformations in Voxblox](Transformations)
 * [Contributing to Voxblox](Modifying-And-Contributing/#contributing-to-voxblox)
-    * [Code style](#code-style)
-    * [Setting up the linter](#setting-up-the-linter)
+    * [Code style](Modifying-And-Contributing/#code-style)
+    * [Setting up the linter](Modifying-And-Contributing/#setting-up-the-linter)
 * [Modifying Voxblox](Modifying-And-Contributing/#modifying-voxblox)
-  * [Serialization](#serialization)
-    * [How to add your own voxel/layer type](#how-to-add-your-own-voxel-layer-type)
+  * [Serialization](Modifying-And-Contributing/#serialization)
+    * [How to add your own voxel/layer type](Modifying-And-Contributing/#how-to-add-your-own-voxel-layer-type)
 
 # Paper and Video
 A video showing sample output from voxblox can be seen [here](https://www.youtube.com/watch?v=PlqT5zNsvwM).
