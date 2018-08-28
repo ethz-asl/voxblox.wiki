@@ -1,4 +1,6 @@
-# Published and Subscribed Topics
+# Voxblox Node (TSDF Server, ESDF Server)
+
+## Published and Subscribed Topics
 
 Note: the voxblox_node has been replaced with tsdf_server (if you want a TSDF) or esdf_server (if you want both a TSDF and an ESDF).
 The tsdf_server and esdf_server publish and subscribe to the following topics:
@@ -25,7 +27,7 @@ The tsdf_server and esdf_server publish and subscribe to the following topics:
   - **`esdf_map_in`** of type `voxblox_msgs::Layer`. Replaces the current ESDF layer with that from this topic. Voxel size and voxels per side should match.
   - **`icp_transform`** of type `geometry_msgs::TransformStamped`. If ICP is enabled, this is the current corrected transform between the world frame and the ICP frame.
 
-# Services
+## Services
 
 The tsdf_server and esdf_server have the following services:
 
@@ -37,11 +39,11 @@ The tsdf_server and esdf_server have the following services:
   - **`publish_pointclouds`** This service has an empty request and response. Publishes TSDF and ESDF pointclouds and slices.
 
 
-# Parameters
+## Parameters
 ------
 A summary of the user setable tsdf_server and esdf_server parameters:
 
-## General Parameters
+### General Parameters
 | Parameter | Description | Default |
 | --------------------  |:-----------:| :-------:|
 | `min_time_between_msgs_sec` |  Minimum time to wait after integrating a message before accepting a new one. | 0.0 |
@@ -50,7 +52,7 @@ A summary of the user setable tsdf_server and esdf_server parameters:
 | `max_block_distance_from_body` | Blocks that are more than this distance from the latest robot pose are deleted, saving memory | 3.40282e+38 |
 
 
-## TSDF Integrator Parameters
+### TSDF Integrator Parameters
 
 The most important parameter here is the selection of the method:
 * "simple" - the most straightfoward integrator. Every point in the pointcloud has a ray cast from the origin through it. Every voxel each ray passes through is updated individually. A very slow and exact approach.
@@ -71,7 +73,7 @@ The most important parameter here is the selection of the method:
 | `allow_clear` | If true points beyond the `max_ray_length_m` will be integrated up to this distance | true |
 | `use_freespace_pointcloud` | If true a second subscription topic `freespace_pointcloud` appears. Clearing rays are cast from beyond this topic's points' truncation distance to assist in clearing freespace voxels | false |
 
-## Fast TSDF Integrator Specific Parameters
+### Fast TSDF Integrator Specific Parameters
 These parameters are only used if the integrator `method` is set to "fast".
 
 | Parameter | Description | Default |
@@ -81,7 +83,7 @@ These parameters are only used if the integrator `method` is set to "fast".
 | `max_integration_time_s` | The time budget for frame integration, if this time is exceeded ray casting is stopped early. Used to guarantee real time performance. | 3.40282e+38 |
 | `clear_checks_every_n_frames` | Governs how often the sets that indicate if a sub-voxel is full or a voxel has had a ray passed through it are cleared. | 1 |
 
-## ESDF Integrator Parameters
+### ESDF Integrator Parameters
 | Parameter | Description | Default |
 | --------------------  |:-----------:| :-------:|
 | `esdf_max_distance_m` | The maximum distance that the esdf will be calculated out to | 2.0 |
@@ -90,7 +92,7 @@ These parameters are only used if the integrator `method` is set to "fast".
 | `clear_sphere_radius` | Radius of the inner sphere where unknown is set to free, in meters. | 1.5 |
 | `occupied_sphere_radius` | Radius of the outer sphere where unknown is set to occupied, in meters. | 5.0 |
 
-## ICP Refinement Parameters
+### ICP Refinement Parameters
 ICP based refinement can be applied to the poses of the input pointclouds before merging.
 
 | Parameter | Description | Default |
@@ -104,7 +106,7 @@ ICP based refinement can be applied to the poses of the input pointclouds before
 | `icp_subsample_keep_ratio` | Random subsampling will be used to reduce the number of points used for matching by this factor.  | 0.05 |
 | `icp_min_match_ratio` | For an ICP refinement to be accepted, at least this ratio of points in the pointcloud must fall within the truncation distance of the existing TSDF layer | 0.5 |
 
-## Input Transform Parameters
+### Input Transform Parameters
 | Parameter | Description | Default |
 | --------------------  |:-----------:| :-------:|
 | `use_tf_transforms` | If true the ros tf tree will be used to get the pose of the sensor relative to the world (`sensor_frame` and `world_frame` will be used). If false the pose must be given via the `transform` topic. | true |
@@ -115,7 +117,7 @@ ICP based refinement can be applied to the poses of the input pointclouds before
 | `T_B_C` | A static transformation from the base to the sensor that will be applied | N/A |
 | `invert_T_B_C` | If the given `T_B_C` should be inverted before it is used | false |
 
-## Output Parameters
+### Output Parameters
 | Parameter | Description | Default |
 | --------------------  |:-----------:| :-------:|
 | `output_mesh_as_pointcloud` | If true the verticies of the generated mesh will be ouput as a pointcloud on the topic `mesh_pointcloud` whenever the generate_mesh service is called. | false |
