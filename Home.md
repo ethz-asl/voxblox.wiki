@@ -30,7 +30,7 @@ Voxblox is a volumetric mapping library based mainly on Truncated Signed Distanc
     * [Output Parameters](The-Voxblox-Node/#output-parameters)
 * [Using Voxblox for Planning](Using-Voxblox-for-Planning)
 * [Transformations in Voxblox](Transformations)
-* [Contributing to voxblox](Modifying-And-Contributing/#contributing-to-voxblox)
+* [Contributing to Voxblox](Modifying-And-Contributing/#contributing-to-voxblox)
     * [Code style](#code-style)
     * [Setting up the linter](#setting-up-the-linter)
 * [Modifying Voxblox](Modifying-And-Contributing/#modifying-voxblox)
