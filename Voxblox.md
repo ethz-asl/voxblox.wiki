@@ -1,0 +1,58 @@
+![voxblox_small](https://cloud.githubusercontent.com/assets/5616392/15180357/536a8776-1781-11e6-8c1d-f2dfa34b1408.gif)
+
+Voxblox is a volumetric mapping library based mainly on Truncated Signed Distance Fields (TSDFs). It varies from other SDF libraries in the following ways:
+ * CPU-only, can be run single-threaded or multi-threaded for some integrators
+ * Support for multiple different layer types (containing different types of voxels)
+ * Serialization using protobufs
+ * Different ways of handling weighting during merging
+ * Different ways of inserting pose information about scans
+ * Tight ROS integration (in voxblox_ros package)
+ * Easily extensible with whatever integrators you want
+ * Features an implementation of building Euclidean Signed Distance Fields (ESDFs, EDTs) directly from TSDFs.
+
+# Table of Contents
+* [Paper and Video](#paper-and-video)
+* [Credits](#credits)
+* [Example Outputs](#example-outputs)
+* [Performance](#performance)
+* [Installation](#installation)
+* [Running Voxblox](#running-voxblox)
+* [Voxblox Node (TSDF Server, ESDF Server)](wiki/The-Voxblox-Node)
+  * [Published and Subscribed Topics](#published-and-subscribed-topics)
+  * [Services](#services)
+  * [Parameters](#parameters)
+    * [General Parameters](#general-parameters)
+    * [TSDF Integrator Parameters](#tsdf-integrator-parameters)
+    * [Fast TSDF Integrator Specific Parameters](#fast-tsdf-integrator-specific-parameters)
+    * [ESDF Integrator Parameters](#esdf-integrator-parameters)
+    * [ICP Refinement Parameters](#icp-refinement-parameters)
+    * [Input Transform Parameters](#input-transform-parameters)
+    * [Output Parameters](#output-parameters)
+* [Using voxblox for planning](#using-voxblox-for-planning)
+* [Transformations in Voxblox](#transformations-in-voxblox)
+* [Contributing to voxblox](#contributing-to-voxblox)
+    * [Code style](#code-style)
+    * [Setting up the linter](#setting-up-the-linter)
+* [Modifying Voxblox](#modifying-voxblox)
+  * [Serialization](#serialization)
+    * [How to add your own voxel/layer type](#how-to-add-your-own-voxel-layer-type)
+
+# Paper and Video
+A video showing sample output from voxblox can be seen [here](https://www.youtube.com/watch?v=PlqT5zNsvwM).
+A video of voxblox being used for online planning on-board a multicopter can be seen [here](https://youtu.be/lrGSwAPzMOQ).
+
+If using voxblox for scientific publications, please cite the following paper, available [here](http://helenol.github.io/publications/iros_2017_voxblox.pdf):
+
+Helen Oleynikova, Zachary Taylor, Marius Fehr, Juan Nieto, and Roland Siegwart, “**Voxblox: Incremental 3D Euclidean Signed Distance Fields for On-Board MAV Planning**”, in *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, 2017.
+
+```latex
+@inproceedings{oleynikova2017voxblox,
+  author={Oleynikova, Helen and Taylor, Zachary and Fehr, Marius and Siegwart, Roland and  Nieto, Juan},
+  booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  title={Voxblox: Incremental 3D Euclidean Signed Distance Fields for On-Board MAV Planning},
+  year={2017}
+}
+```
+
+# Credits
+This library was written primarily by Helen Oleynikova and Marius Fehr, with significant contributions from Zachary Taylor, Alexander Millane, and others. The marching cubes meshing and ROS mesh generation were taken or heavily derived from [open_chisel](https://github.com/personalrobotics/OpenChisel). We've retained the copyright headers for the relevant files.
