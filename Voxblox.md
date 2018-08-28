@@ -17,7 +17,7 @@ Voxblox is a volumetric mapping library based mainly on Truncated Signed Distanc
 * [Performance](#performance)
 * [Installation](#installation)
 * [Running Voxblox](#running-voxblox)
-* [Voxblox Node (TSDF Server, ESDF Server)](wiki/The-Voxblox-Node)
+* [Voxblox Node (TSDF Server, ESDF Server)](The-Voxblox-Node)
   * [Published and Subscribed Topics](#published-and-subscribed-topics)
   * [Services](#services)
   * [Parameters](#parameters)
