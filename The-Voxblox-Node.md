@@ -1,4 +1,14 @@
-# Voxblox Node (TSDF Server, ESDF Server)
+## Table of Contents
+* [Published and Subscribed Topics](#published-and-subscribed-topics)
+* [Services](#services)
+* [Parameters](#parameters)
+  * [General Parameters](#general-parameters)
+  * [TSDF Integrator Parameters](#tsdf-integrator-parameters)
+  * [Fast TSDF Integrator Specific Parameters](#fast-tsdf-integrator-specific-parameters)
+  * [ESDF Integrator Parameters](#esdf-integrator-parameters)
+  * [ICP Refinement Parameters](#icp-refinement-parameters)
+  * [Input Transform Parameters](#input-transform-parameters)
+  * [Output Parameters](#output-parameters)
 
 ## Published and Subscribed Topics
 
