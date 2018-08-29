@@ -12,32 +12,32 @@ Voxblox is a volumetric mapping library based mainly on Truncated Signed Distanc
 
 ![example_gif](http://i.imgur.com/2wLztFm.gif)
 
-# Wiki Table of Contents
+# Table of Contents
 * [Paper and Video](#paper-and-video)
 * [Credits](#credits)
-* [Example Outputs](Example-Outputs)
-* [Performance](Performance)
-* [Installation](Installation)
-* [Running Voxblox](Running-Voxblox)
-* [Voxblox Node (TSDF Server, ESDF Server)](The-Voxblox-Node)
-  * [Published and Subscribed Topics](The-Voxblox-Node/#published-and-subscribed-topics)
-  * [Services](The-Voxblox-Node/#services)
-  * [Parameters](The-Voxblox-Node#parameters)
-    * [General Parameters](The-Voxblox-Node/#general-parameters)
-    * [TSDF Integrator Parameters](The-Voxblox-Node/#tsdf-integrator-parameters)
-    * [Fast TSDF Integrator Specific Parameters](The-Voxblox-Node/#fast-tsdf-integrator-specific-parameters)
-    * [ESDF Integrator Parameters](The-Voxblox-Node/#esdf-integrator-parameters)
-    * [ICP Refinement Parameters](The-Voxblox-Node/#icp-refinement-parameters)
-    * [Input Transform Parameters](The-Voxblox-Node/#input-transform-parameters)
-    * [Output Parameters](The-Voxblox-Node/#output-parameters)
-* [Using Voxblox for Planning](Using-Voxblox-for-Planning)
-* [Transformations in Voxblox](Transformations)
-* [Contributing to Voxblox](Modifying-And-Contributing/#contributing-to-voxblox)
-    * [Code style](Modifying-And-Contributing/#code-style)
-    * [Setting up the linter](Modifying-And-Contributing/#setting-up-the-linter)
-* [Modifying Voxblox](Modifying-And-Contributing/#modifying-voxblox)
-  * [Serialization](Modifying-And-Contributing/#serialization)
-    * [How to add your own voxel/layer type](Modifying-And-Contributing/#how-to-add-your-own-voxel-layer-type)
+* [Example Outputs](https://github.com/ethz-asl/voxblox/wiki/Example-Outputs)
+* [Performance](https://github.com/ethz-asl/voxblox/wiki/Performance)
+* [Installation](https://github.com/ethz-asl/voxblox/wiki/Installation)
+* [Running Voxblox](https://github.com/ethz-asl/voxblox/wiki/Running-Voxblox)
+* [Voxblox Node (TSDF Server, ESDF Server)](https://github.com/ethz-asl/voxblox/wiki/The-Voxblox-Node)
+  * [Published and Subscribed Topics](https://github.com/ethz-asl/voxblox/wiki/The-Voxblox-Node/#published-and-subscribed-topics)
+  * [Services](https://github.com/ethz-asl/voxblox/wiki/The-Voxblox-Node/#services)
+  * [Parameters](https://github.com/ethz-asl/voxblox/wiki/The-Voxblox-Node#parameters)
+    * [General Parameters](https://github.com/ethz-asl/voxblox/wiki/The-Voxblox-Node/#general-parameters)
+    * [TSDF Integrator Parameters](https://github.com/ethz-asl/voxblox/wiki/The-Voxblox-Node/#tsdf-integrator-parameters)
+    * [Fast TSDF Integrator Specific Parameters](https://github.com/ethz-asl/voxblox/wiki/The-Voxblox-Node/#fast-tsdf-integrator-specific-parameters)
+    * [ESDF Integrator Parameters](https://github.com/ethz-asl/voxblox/wiki/The-Voxblox-Node/#esdf-integrator-parameters)
+    * [ICP Refinement Parameters](https://github.com/ethz-asl/voxblox/wiki/The-Voxblox-Node/#icp-refinement-parameters)
+    * [Input Transform Parameters](https://github.com/ethz-asl/voxblox/wiki/The-Voxblox-Node/#input-transform-parameters)
+    * [Output Parameters](https://github.com/ethz-asl/voxblox/wiki/The-Voxblox-Node/#output-parameters)
+* [Using Voxblox for Planning](https://github.com/ethz-asl/voxblox/wiki/Using-Voxblox-for-Planning)
+* [Transformations in Voxblox](https://github.com/ethz-asl/voxblox/wiki/Transformations)
+* [Contributing to Voxblox](https://github.com/ethz-asl/voxblox/wiki/Modifying-And-Contributing/#contributing-to-voxblox)
+    * [Code style](https://github.com/ethz-asl/voxblox/wiki/Modifying-And-Contributing/#code-style)
+    * [Setting up the linter](https://github.com/ethz-asl/voxblox/wiki/Modifying-And-Contributing/#setting-up-the-linter)
+* [Modifying Voxblox](https://github.com/ethz-asl/voxblox/wiki/Modifying-And-Contributing/#modifying-voxblox)
+  * [Serialization](https://github.com/ethz-asl/voxblox/wiki/Modifying-And-Contributing/#serialization)
+    * [How to add your own voxel/layer type](https://github.com/ethz-asl/voxblox/wiki/Modifying-And-Contributing/#how-to-add-your-own-voxel-layer-type)
 
 # Paper and Video
 A video showing sample output from voxblox can be seen [here](https://www.youtube.com/watch?v=PlqT5zNsvwM).
@@ -58,3 +58,5 @@ Helen Oleynikova, Zachary Taylor, Marius Fehr, Juan Nieto, and Roland Siegwart, 
 
 # Credits
 This library was written primarily by Helen Oleynikova and Marius Fehr, with significant contributions from Zachary Taylor, Alexander Millane, and others. The marching cubes meshing and ROS mesh generation were taken or heavily derived from [open_chisel](https://github.com/personalrobotics/OpenChisel). We've retained the copyright headers for the relevant files.
+
+![offline_manifold](https://i.imgur.com/pvHhVsL.png)
