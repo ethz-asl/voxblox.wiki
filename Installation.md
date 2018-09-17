@@ -20,6 +20,7 @@ catkin config --merge-devel
 If using [**SSH keys for github**](https://help.github.com/articles/connecting-to-github-with-ssh/) (recommended):
 ```
 cd ~/catkin_ws/src/
+git clone git@github.com:ethz-asl/voxblox.git
 wstool init . ./voxblox/voxblox_ssh.rosinstall
 wstool update
 ```
@@ -27,6 +28,7 @@ wstool update
 If **not using SSH** keys but using https instead:
 ```
 cd ~/catkin_ws/src/
+git clone https://github.com/ethz-asl/voxblox.git
 wstool init . ./voxblox/voxblox_https.rosinstall
 wstool update
 ```
